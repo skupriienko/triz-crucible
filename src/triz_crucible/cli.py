@@ -11,7 +11,7 @@ from typing import Any
 from .engine import compile_ifr, decode_contradiction, reduce_to_mve, run_metis_protocol, verify_atlas_links
 from .models import SeparationAxis
 
-VERSION = "1.0.1"
+VERSION = "1.0.2"
 
 
 def _run_selftest() -> dict[str, Any]:

@@ -18,3 +18,9 @@ coverage.xml
 target/
 rust/target/
 .env
+
+*$py.class
+.mutmut-cache
+mutants/
+htmlcov/
+venv/

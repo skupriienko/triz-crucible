@@ -1,10 +1,10 @@
 [build-system]
-requires = ["setuptools>=61.0"]
+requires = ["setuptools>=75.0.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "triz-crucible"
-version = "1.0.1"
+version = "1.0.2"
 description = "Break engineering deadlocks where improving one metric degrades another: Altshuller 39x39 TRIZ contradiction resolver, Ideal Final Result (IFR) ideality scorer, 5-stage Metis protocol, MVE slicer, and Atlas traceability gate."
 readme = "README.md"
 authors = [
@@ -41,8 +41,8 @@ dependencies = []
 dev = [
   "pytest>=8.0.0",
   "pytest-cov>=5.0.0",
-  "ruff>=0.4.0",
-  "mypy>=1.10.0",
+  "ruff>=0.11.0",
+  "mypy>=1.14.0",
   "build>=1.2.0"
 ]
 
