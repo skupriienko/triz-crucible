@@ -21,6 +21,7 @@ triz-crucible --help
 
 ```python
 """Quickstart example for triz-crucible."""
+
 from triz_crucible import (
     SeparationAxis,
     compile_ifr,

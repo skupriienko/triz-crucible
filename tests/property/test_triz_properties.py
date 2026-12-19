@@ -16,10 +16,7 @@ def test_property_all_distinct_39x39_pairs_resolve_to_valid_principles() -> None
 
 
 def test_property_mve_never_exceeds_effort_budget() -> None:
-    features = [
-        {"name": f"f{i}", "value": float((i * 3) % 11 + 1), "effort": float((i % 4) + 1)}
-        for i in range(1, 10)
-    ]
+    features = [{"name": f"f{i}", "value": float((i * 3) % 11 + 1), "effort": float((i % 4) + 1)} for i in range(1, 10)]
     for budget in (1.0, 3.0, 7.0, 15.0):
         res = reduce_to_mve(features, budget)
         assert res.total_effort <= budget + 1e-9

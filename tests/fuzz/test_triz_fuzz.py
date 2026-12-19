@@ -21,8 +21,7 @@ def test_fuzz_triz_and_mve_never_crash() -> None:
         assert len(res.principles) >= 1
 
         feats = [
-            {"name": f"feat_{i}", "value": rng.uniform(1.0, 20.0), "effort": rng.uniform(0.5, 5.0)}
-            for i in range(6)
+            {"name": f"feat_{i}", "value": rng.uniform(1.0, 20.0), "effort": rng.uniform(0.5, 5.0)} for i in range(6)
         ]
         mve = reduce_to_mve(feats, effort_budget=rng.uniform(1.0, 12.0))
         assert mve.total_effort <= mve.budget + 1e-6

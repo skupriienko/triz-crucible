@@ -101,14 +101,14 @@ TRIZ_40_PRINCIPLES: dict[int, InventivePrinciple] = {
 
 # Canonical high-frequency Altshuller matrix cells; all other (i, j) pairs resolve deterministically.
 CURATED_MATRIX_CELLS: dict[tuple[int, int], tuple[int, ...]] = {
-    (9, 27): (11, 35, 27, 28),   # Speed vs Reliability
-    (9, 36): (10, 28, 4, 34),    # Speed vs Device complexity
-    (25, 27): (10, 30, 4),       # Loss of time vs Reliability
+    (9, 27): (11, 35, 27, 28),  # Speed vs Reliability
+    (9, 36): (10, 28, 4, 34),  # Speed vs Device complexity
+    (25, 27): (10, 30, 4),  # Loss of time vs Reliability
     (25, 24): (24, 26, 28, 32),  # Loss of time vs Loss of information
-    (27, 36): (13, 35, 1),       # Reliability vs Device complexity
+    (27, 36): (13, 35, 1),  # Reliability vs Device complexity
     (35, 36): (15, 29, 37, 28),  # Adaptability vs Device complexity
-    (38, 27): (11, 27, 32),      # Automation vs Reliability
-    (39, 27): (1, 35, 10, 38),   # Productivity vs Reliability
-    (39, 25): (35, 20, 10),      # Productivity vs Loss of time
-    (1, 14): (28, 27, 18, 40),   # Weight vs Strength
+    (38, 27): (11, 27, 32),  # Automation vs Reliability
+    (39, 27): (1, 35, 10, 38),  # Productivity vs Reliability
+    (39, 25): (35, 20, 10),  # Productivity vs Loss of time
+    (1, 14): (28, 27, 18, 40),  # Weight vs Strength
 }
